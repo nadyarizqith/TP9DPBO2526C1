@@ -6,7 +6,7 @@ dalam mata kuliah Desain Pemrograman Berorientasi Objek untuk keberkahanNya
 maka saya tidak melakukan kecurangan seperti yang telah dispesifikasikan. Aamiin.
 Project Praktikum Desain Pemrograman Berbasis Objek (DPBO).
 
-Aplikasi CRUD rekrutmen/HR dengan arsitektur **Model–View–Presenter (Strict Passive View)** menggunakan PHP native + PDO + MySQL. Terdiri dari dua modul:
+Aplikasi CRUD rekrutmen/HR dengan arsitektur **Model–View–Presenter (Strict Passive View)**
 
 | Modul | Keterangan |
 |-------|------------|
